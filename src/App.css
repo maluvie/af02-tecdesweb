@@ -1,0 +1,49 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+:root{
+  --cor-adicionar:#239589;
+  --cor-remover:#E71D36;
+  --cor-background: #FFAA33;
+  --branco: #FDFFFC;
+  --preto:#011627;
+}
+
+*{
+  font-family: "Inter";
+  background-color: var(--cor-background);
+}
+
+div{
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+}
+
+h1 {
+  color: var(--branco);
+  font-size: 150px;
+}
+
+section {
+  display: flex;
+  gap: 30px;
+  justify-content:center;
+}
+
+button {
+  color: var(--branco);
+  font-size: 25px;
+  font-weight: 700;
+  text-decoration: none;
+  border: none;
+  padding: 20px;
+  border-radius: 40px;
+}
+
+.botao__adicionar {
+  background-color: var(--cor-adicionar);
+}
+
+.botao__remover {
+  background-color: var(--cor-remover);
+}
